@@ -34,7 +34,7 @@ Then a candy with a `package.json` is built through this builder.
 - `candy/plugin-builder-npm/` — the plugin module: `plugin.go`,
   `schema/npm.cue`, `cmd/serve/main.go`.
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
